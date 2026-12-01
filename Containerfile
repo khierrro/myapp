@@ -1,4 +1,4 @@
-FROM docker.io/library/python:3.8-slim
+FROM docker.io/library/python:3.12-slim
 
 WORKDIR /app
 RUN apt-get update \
