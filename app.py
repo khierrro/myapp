@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def index():
-    raise RuntimeError("bug versi 3")
+    return jsonify(message="Versi 2: pipeline berjalan otomatis!")
 
 
 @app.route("/health")
