@@ -1,0 +1,9 @@
+.git
+.github
+.venv
+__pycache__
+.pytest_cache
+test_app.py
+deploy
+image.tar
+.env

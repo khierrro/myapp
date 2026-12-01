@@ -1,0 +1,17 @@
+[Unit]
+Description=MyApp latihan CI/CD
+After=network-online.target
+Wants=network-online.target
+
+[Container]
+Image=docker.io/USERNAME_DOCKERHUB/myapp:latest
+AutoUpdate=registry
+PublishPort=18080:8080
+CgroupsMode=disabled
+
+[Service]
+Restart=always
+TimeoutStartSec=300
+
+[Install]
+WantedBy=default.target
